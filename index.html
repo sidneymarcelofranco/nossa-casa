@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Diário da nossa casa</title>
+<meta name="description" content="Histórico, cronograma e projeto da construção da nossa casa.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1c16);--ink:light-dark(#12271d,#eaf4ed);--soft:light-dark(#4d6156,#a5bbae);--line:light-dark(#d3ddd6,#2b4337);--panel:light-dark(#e7f1ea,#172b22);--earth:light-dark(#b9472a,#e0714f);--sun:#ffc51f;--forest:#143d2b;}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,.n{font-family:Gabarito,Figtree,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,68px);max-width:13em}h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:24px}p{margin:0;max-width:64ch}
+a{color:inherit}:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--forest)}
+header{position:relative;isolation:isolate;background:var(--forest);color:#fff;display:flex;flex-direction:column;min-height:clamp(480px,50vw,800px)}header>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;z-index:-2}header::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#07150ec0,#07150e30 24%,#07150e40 42%,#07150eb0 66%,#07150ee6)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,16px)}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top{margin-top:auto;padding:0 max(5vw,16px) clamp(24px,4vw,52px)}.top p{font-size:clamp(18px,2vw,22px);margin-top:14px;max-width:44ch}
+.facts{background:var(--forest);color:#fff;padding:26px max(5vw,16px)}.facts .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}.facts .n{font-size:clamp(27px,3.4vw,40px);display:block;white-space:nowrap}.facts span{font-size:16px}
+.lead{color:var(--soft);margin:12px 0 32px}
+.reg{display:grid;grid-template-columns:180px minmax(0,1fr);gap:0 36px}
+.reg>time{font-family:Gabarito,sans-serif;font-weight:700;font-size:22px;line-height:1.15;padding-top:3px}.reg>time::first-letter{text-transform:uppercase}.reg>time small{display:block;font:500 16px/1.4 Figtree,sans-serif;color:var(--soft)}
+.reg>div{border-left:4px solid var(--line);padding:0 0 48px 32px;position:relative}.reg>div::before{content:"";position:absolute;left:-13px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--earth);box-shadow:0 0 0 5px var(--bg)}
+.reg.next>div{border-left-style:dashed}.reg.next>div::before{background:var(--sun)}.reg:last-child>div{padding-bottom:0}
+.reg p{margin-top:8px}.reg .et{color:var(--soft);font-size:16px;margin-top:4px}
+.fotos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:18px}.fotos figure{margin:0;grid-column:span 2}.fotos figure:first-child:not(:nth-last-child(3n)),.fotos.one figure{grid-column:span 6}.fotos.two figure{grid-column:span 3!important}
+.fotos button{padding:0;border:0;background:var(--panel);display:block;width:100%;cursor:zoom-in;border-radius:6px;overflow:hidden}.fotos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.fotos figure:first-child:not(:nth-last-child(3n)) img,.fotos.one img{aspect-ratio:16/10}.fotos video{display:block;width:100%;max-height:70vh;background:#000;border-radius:6px}.fotos figcaption{font-size:15px;color:var(--soft);margin-top:6px}
+.fotos.alta{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}.fotos.alta figure,.fotos.alta figure:first-child,.fotos.alta figure:last-child{grid-column:auto!important;max-width:300px}.fotos.alta img,.fotos.alta video{aspect-ratio:3/4!important;object-fit:cover}
+.fotos.inteira{grid-template-columns:minmax(0,1fr)}.fotos.inteira figure{grid-column:auto!important}.fotos.inteira button{background:#fff;padding:14px;border:1px solid var(--line)}.fotos.inteira img{aspect-ratio:auto!important;object-fit:contain}
+.fotos.folhas{grid-template-columns:repeat(3,minmax(0,1fr))}.fotos.folhas img{height:clamp(150px,26vw,340px)}
+.fotos.planta{grid-template-columns:repeat(2,minmax(0,1fr))}
+.amb{columns:2;column-gap:32px;margin-top:28px}.amb div{break-inside:avoid;margin-bottom:28px}.amb p{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-top:1px solid var(--line)}.amb h3{margin-bottom:10px}.amb b{font-weight:600;white-space:nowrap}
+.troca{display:flex;gap:8px;margin:14px 0}.troca button{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;border:1px solid currentColor;border-radius:6px;background:none;color:inherit;cursor:pointer}.troca button[aria-pressed=true]{background:var(--forest);color:#fff}.cima{margin:0 0 44px}.cima img{display:block;width:100%;max-width:1160px;aspect-ratio:16/11;border-radius:6px}.cima figcaption{font-size:15px;color:var(--soft);margin-top:6px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 10px;margin:16px 0 44px}.gal figure{margin:0}.gal button{padding:0;border:0;background:var(--panel);display:block;width:100%;cursor:zoom-in;border-radius:6px;overflow:hidden}.gal img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.gal figcaption{font-size:15px;color:var(--soft);margin-top:6px}.gal.um figure:first-child{grid-area:span 2/span 2;display:flex;flex-direction:column}.gal.um figure:first-child button{flex:1}.gal.um figure:first-child img{height:100%;aspect-ratio:auto}
+.plan{background:var(--panel)}
+.gantt{display:grid;gap:26px;position:relative}.mes{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));font-size:15px;font-weight:600;color:var(--soft);margin-bottom:18px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:baseline}.g p{grid-column:1/-1;color:var(--soft)}.g b{font-weight:600;font-size:16px;text-align:right}
+.trk{grid-column:1/-1;height:26px;margin-top:8px;position:relative;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12.5%)}.trk i{position:absolute;inset-block:0;border-radius:4px;background:var(--earth);min-width:6px}.trk i.prevista{background:color-mix(in srgb,var(--earth) 50%,var(--panel));border:2px solid var(--earth)}.trk i.andamento{background:var(--sun);border:2px solid var(--forest)}.trk u{position:absolute;inset-block:-5px;width:3px;background:var(--ink)}
+.fine{font-size:16px;color:var(--soft);margin-top:32px}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:28px}.proj h3{margin-bottom:12px}
+.lista{list-style:none;margin:28px 0 0;padding:0;columns:2;column-gap:56px}.lista li{break-inside:avoid;display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 14px;padding:14px 0;border-top:1px solid var(--line);font-weight:600}.lista li::before{content:"";width:22px;height:22px;margin-top:2px;border:2px solid var(--earth);border-radius:5px}.lista li.ok::before{content:"✓";background:var(--earth);color:var(--bg);font-size:15px;line-height:18px;text-align:center}.lista small{grid-column:2;font-size:15px;font-weight:400;color:var(--soft)}
+footer{background:var(--forest);color:#fff;padding:36px max(5vw,16px)}
+dialog{border:0;padding:0;background:#07120d;color:#fff;width:100%;height:100dvh;max-width:none;max-height:none}dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}#palco{overflow:auto}dialog img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}#palco.z img{width:max(1500px,180vw);height:auto;max-width:none;cursor:zoom-out}dialog p{padding:12px 16px;margin:auto;min-height:50px}
+.bar{display:flex;gap:8px;padding:10px 12px}.bar button{font:600 16px Figtree,sans-serif;min-height:44px;padding:0 18px;background:none;border:1px solid #fff;color:#fff;border-radius:6px;cursor:pointer}.bar button:last-child{margin-left:auto}
+@media(max-width:720px){header{min-height:0}header>img{position:static;order:0;height:auto;aspect-ratio:4/3;object-position:62% 50%}header::after{display:none}header nav{order:-1}.top{padding-top:22px}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal.um figure:first-child{grid-area:auto/span 2}.gal.um figure:first-child img{aspect-ratio:3/2}.facts .in{grid-template-columns:repeat(2,minmax(0,1fr))}.reg{grid-template-columns:minmax(0,1fr)}.reg>time{padding:0 0 8px 28px;border-left:4px solid var(--line)}.reg.next>time{border-left-style:dashed}.reg>time small{display:inline;margin-left:8px}.reg>div{padding-left:28px}.proj{grid-template-columns:minmax(0,1fr)}.fotos figure{grid-column:span 3}.fotos figure:first-child,.fotos figure:last-child:nth-child(even){grid-column:span 6}}
+@media(max-width:600px){.lista,.amb{columns:1}.fotos.alta{grid-template-columns:repeat(2,minmax(0,1fr))}nav{gap:0 18px}.g{grid-template-columns:minmax(0,1fr)}.g b{text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header nav{padding-left:max(5vw,16px,calc(50vw - 580px))}
+</style></head><body>
+<header id="inicio">
+<img src="midia/projeto2-3d-04.jpg" alt="Imagem 3D da casa nova, com jardim e piscina ao entardecer">
+<nav aria-label="Seções"><a href="#historico">Histórico</a><a href="#cronograma">Cronograma</a><a href="#projeto">Projeto</a><a href="#contratar">A contratar</a></nav>
+<div class="top"><div class="in"><h1>Nossa casa em Bom Jesus dos Perdões</h1><p id="agora"></p></div></div>
+</header>
+<div class="facts"><div class="in"><div><b class="n">195,24 m²</b><span>de área total</span></div><div><b class="n">5 etapas</b><span>da fundação aos arremates</span></div><div><b class="n" id="f1"></b><span>início previsto da fundação</span></div><div><b class="n" id="f2"></b><span>conclusão prevista</span></div></div></div>
+<main>
+<section class="band" id="historico"><div class="in"><h2>Histórico da obra</h2><p class="lead">Fotos, vídeos e o que aconteceu em cada data, do mais recente ao mais antigo. As datas aproximadas vêm dos arquivos e das mensagens.</p><div id="regs"></div></div></section>
+<section class="band plan" id="cronograma"><div class="in"><h2>Cronograma</h2><p class="lead">São 240 dias corridos, em cinco etapas feitas uma depois da outra.</p>
+<div class="mes" aria-hidden="true" id="mes"></div><div class="gantt" id="gantt"></div>
+<p class="fine">Datas previstas, calculadas pelos prazos da minuta do contrato, que ainda não foi assinado. Chuva, terreno ou falta de material podem somar até 60 dias.</p></div></section>
+<section class="band" id="projeto"><div class="in"><h2>Projeto da casa</h2><p class="lead">Estrutura de concreto armado, com piscina e garagem coberta. A obra já deixa a passagem pronta para ar-condicionado, aquecimento e energia solar.</p>
+<div id="terreno"></div><h3>Por fora</h3><div id="render"></div><h3>Por dentro</h3><div id="interiores"></div><div class="proj" style="margin-top:0"><div><h3>Planta</h3><div id="planta"></div></div><div><h3>Fachadas</h3><div id="fachadas"></div><div class="amb" id="amb"></div></div></div></div></section>
+<section class="band plan" id="contratar"><div class="in"><h2>O que ainda falta contratar</h2><p class="lead" style="margin-bottom:0">Estes serviços ficam fora do contrato de mão de obra. Cada item é marcado quando for fechado.</p><ul class="lista" id="lista"></ul></div></section>
+</main>
+<footer><div class="in"><p id="upd"></p><p style="margin-top:8px"><a href="https://claude.ai/artifact/F6vTtahCPsS2KJwcuNUcGc">Gastos da obra</a> (só abre para pessoas autorizadas)</p></div></footer>
+<dialog id="ver" aria-label="Foto ampliada"><div class="bar"><button id="ant">Anterior</button><button id="prox">Próxima</button><button id="fechar">Fechar</button></div><div id="palco"><img id="grande" alt=""></div><p id="leg"></p></dialog>
+<script src="dados.js"></script>
+<script>{
+const O=window.OBRA,$=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const D=s=>new Date(s+'T12:00'),f=(s,o)=>D(s).toLocaleDateString('pt-BR',o),curta=s=>f(s,{day:'2-digit',month:'2-digit',year:'numeric'}),dm=s=>f(s,{day:'2-digit',month:'2-digit'});
+const hoje=new Date();hoje.setHours(12,0,0,0);const dias=(a,b)=>Math.round((b-a)/864e5);
+const falta=dias(hoje,D(O.inicio)),total=dias(D(O.inicio),D(O.fim))+1,feitas=O.etapas.filter(e=>e.situacao=='concluida').length,atual=O.etapas.find(e=>e.situacao=='andamento');
+$('f1').textContent=curta(O.inicio);$('f2').textContent=curta(O.fim);
+$('agora').textContent=feitas==O.etapas.length?'A obra está concluída.':atual?`Agora: ${atual.nome.toLowerCase()}. ${feitas} de ${O.etapas.length} etapas concluídas.`:falta>1?`O terreno está limpo e a obra começou. Faltam ${falta} dias para o início previsto da fundação.`:falta==1?'O terreno está limpo e a obra começou. A fundação tem início previsto para amanhã.':falta==0?'O início da fundação está previsto para hoje.':`${feitas} de ${O.etapas.length} etapas concluídas.`;
+const fotos=[];
+const midia=(l,k='')=>l&&l.length?`<div class="fotos ${k} ${l.length==1?'one':l.length==2?'two':''}">`+l.map(m=>{let x;if(/\.(mp4|webm)$/i.test(m.src))x=`<video controls playsinline preload="metadata" src="${esc(m.src)}"${m.capa?` poster="${esc(m.capa)}"`:''} aria-label="${esc(m.alt)}"></video>`;else{fotos.push(m);x=`<button data-f="${fotos.length-1}" aria-label="Ampliar: ${esc(m.alt)}"><img loading="lazy" src="${esc(m.src)}" alt="${esc(m.alt)}"></button>`}return`<figure>${x}${m.legenda?`<figcaption>${esc(m.legenda)}</figcaption>`:''}</figure>`}).join('')+'</div>':'';
+const linha=(r,c='')=>`<article class="reg ${c}"><time datetime="${esc(r.data)}">${f(r.data,r.mes?{month:'long'}:{day:'numeric',month:'long'})}<small>${D(r.data).getFullYear()}${r.aprox?', data aproximada':''}</small></time><div><h3>${esc(r.titulo)}</h3><p class="et">${esc(r.etapa)}</p><p>${esc(r.texto)}</p>${midia(r.midias,r.alta?'alta':r.folhas?'inteira folhas':r.inteira?'inteira':'')}${midia(r.emPe,'alta')}</div></article>`;
+const prox=O.etapas.find(e=>e.situacao=='prevista');
+$('regs').innerHTML=(prox?linha({data:prox.inicio,titulo:'A seguir: '+prox.nome.toLowerCase(),etapa:'Início previsto',texto:prox.texto},'next'):'')+[...O.historico].sort((a,b)=>a.data<b.data?1:-1).map(r=>linha(r)).join('');
+const a0=new Date(2027,0,1,12),a1=new Date(2027,8,1,12),pc=d=>dias(a0,d)/dias(a0,a1)*100;
+$('mes').innerHTML=['jan','fev','mar','abr','mai','jun','jul','ago'].map(m=>`<span>${m}</span>`).join('');
+const S={prevista:'Prevista',andamento:'Em andamento',concluida:'Concluída'},hj=pc(hoje);
+$('gantt').innerHTML=O.etapas.map(e=>`<div class="g"><h3>${esc(e.nome)}</h3><b>${dm(e.inicio)} a ${dm(e.fim)}, ${e.dias} dias. ${S[e.situacao]}</b><p>${esc(e.texto)}</p><div class="trk"><i class="${esc(e.situacao)}" style="left:${pc(D(e.inicio))}%;width:${(dias(D(e.inicio),D(e.fim))+1)/dias(a0,a1)*100}%"></i>${hj>=0&&hj<=100?`<u style="left:${hj}%" title="Hoje"></u>`:''}</div></div>`).join('');
+const gal=(l,k='')=>`<div class="gal ${k}">`+l.map(m=>{fotos.push(m);return`<figure><button data-f="${fotos.length-1}" aria-label="Ampliar: ${esc(m.alt)}"><img loading="lazy" src="${esc(m.src)}" alt="${esc(m.alt)}"></button><figcaption>${esc(m.legenda)}</figcaption></figure>`}).join('')+'</div>';
+if(O.terreno){const T=O.terreno;$('terreno').innerHTML='<h3>A casa no terreno</h3><div class="troca" role="group" aria-label="Vista de cima"><button data-t="hoje">Só o terreno</button><button data-t="depois">Com a casa pronta</button></div><figure class="cima"><img alt=""><figcaption></figcaption></figure>';
+const vai=q=>{const m=T[q],f=$('terreno');f.querySelector('img').src=m.src;f.querySelector('img').alt=m.alt;f.querySelector('figcaption').textContent=m.legenda+'. Satélite: Google.';f.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==q))};
+$('terreno').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>vai(b.dataset.t));new Image().src=T.hoje.src;vai('depois')}
+$('render').innerHTML=gal(O.render);$('interiores').innerHTML=gal(O.interiores,'um');$('planta').innerHTML=midia(O.planta,'inteira planta');if(!O.planta.length)$('planta').parentNode.remove();
+$('fachadas').innerHTML=midia(O.fachadas,'inteira');$('amb').innerHTML=O.ambientes.map(a=>`<div><h3>${esc(a.andar)}</h3>${a.itens.map(([n,m])=>`<p><span>${esc(n)}</span><b>${esc(m)} m²</b></p>`).join('')}</div>`).join('');
+$('lista').innerHTML=O.contratar.map(c=>`<li class="${c.feito?'ok':''}"><span>${esc(c.nome)}${c.feito?' (contratado)':''}</span>${c.nota?`<small>${esc(c.nota)}</small>`:''}</li>`).join('');
+$('upd').textContent='Último registro em '+f(O.historico.map(r=>r.data).sort().pop(),{day:'numeric',month:'long',year:'numeric'})+'.';
+let k=0;const v=$('ver'),abre=i=>{k=(i+fotos.length)%fotos.length;$('palco').className='';$('grande').src=fotos[k].src;$('grande').alt=fotos[k].alt;$('leg').textContent=fotos[k].legenda||fotos[k].alt};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){abre(+b.dataset.f);v.showModal()}});
+$('grande').onclick=()=>$('palco').classList.toggle('z');$('ant').onclick=()=>abre(k-1);$('prox').onclick=()=>abre(k+1);$('fechar').onclick=()=>v.close();
+v.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')abre(k-1);if(e.key=='ArrowRight')abre(k+1)});
+}</script></body></html>
