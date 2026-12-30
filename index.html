@@ -47,7 +47,7 @@ dialog{border:0;padding:0;background:#07120d;color:#fff;width:100%;height:100dvh
 @media(max-width:600px){.lista,.amb{columns:1}.fotos.alta{grid-template-columns:repeat(2,minmax(0,1fr))}nav{gap:0 18px}.g{grid-template-columns:minmax(0,1fr)}.g b{text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 header nav{padding-left:max(5vw,16px,calc(50vw - 580px))}
-.cred{display:flex;flex-wrap:wrap;gap:16px 56px;margin:0 0 24px}.cred dt{font-size:15px;opacity:.85}.cred dd{margin:2px 0 0;font-weight:600;font-size:18px}
+.cred{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}.cred>div{display:flex;flex-direction:column;align-items:flex-start}.cred b{font-size:20px;line-height:1.3}.cred span{opacity:.85}.cred a,.fim a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}.fim{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 32px;margin-top:20px;padding-top:12px;border-top:1px solid #ffffff40;font-size:15px}@media(max-width:600px){.cred{grid-template-columns:minmax(0,1fr)}.fim{flex-direction:column;align-items:flex-start;padding-top:18px}}
 </style></head><body>
 <header id="inicio">
 <img src="midia/projeto2-3d-04.jpg" alt="Imagem 3D da casa nova, com jardim e piscina ao entardecer">
@@ -64,7 +64,10 @@ header nav{padding-left:max(5vw,16px,calc(50vw - 580px))}
 <div id="terreno"></div><h3>Por fora</h3><div id="render"></div><h3>Por dentro</h3><div id="interiores"></div><div class="proj" style="margin-top:0"><div><h3>Planta</h3><div id="planta"></div></div><div><h3>Fachadas</h3><div id="fachadas"></div><div class="amb" id="amb"></div></div></div></div></section>
 <section class="band plan" id="contratar"><div class="in"><h2>O que ainda falta contratar</h2><p class="lead" style="margin-bottom:0">Estes serviços ficam fora do contrato de mão de obra. Cada item é marcado quando for fechado.</p><ul class="lista" id="lista"></ul></div></section>
 </main>
-<footer><div class="in"><dl class="cred"><div><dt>Cliente e desenvolvedor do site</dt><dd>Sidney Franco<br><a href="https://www.linkedin.com/in/sidneymarcelofranco/">LinkedIn</a></dd></div><div><dt>Engenheiro responsável pelos serviços</dt><dd>Harrison Shimabukuro Gonçalves<br><a href="https://www.imocon.com.br">Imocon Negócios Imobiliários</a></dd></div></dl><p id="upd"></p><p style="margin-top:8px"><a href="https://claude.ai/artifact/F6vTtahCPsS2KJwcuNUcGc">Gastos da obra</a> (só abre para pessoas autorizadas)</p></div></footer>
+<footer><div class="in">
+<div class="cred"><div><b>Sidney Franco</b><span>Cliente e desenvolvedor do site</span><a href="https://www.linkedin.com/in/sidneymarcelofranco/">LinkedIn</a></div><div><b>Harrison Shimabukuro Gonçalves</b><span>Engenheiro responsável pelos serviços</span><a href="https://www.imocon.com.br">Imocon Negócios Imobiliários</a></div></div>
+<div class="fim"><span id="upd"></span><a href="https://claude.ai/artifact/F6vTtahCPsS2KJwcuNUcGc">Gastos da obra (acesso restrito)</a></div>
+</div></footer>
 <dialog id="ver" aria-label="Foto ampliada"><div class="bar"><button id="ant">Anterior</button><button id="prox">Próxima</button><button id="fechar">Fechar</button></div><div id="palco"><img id="grande" alt=""></div><p id="leg"></p></dialog>
 <script src="dados.js"></script>
 <script>{
