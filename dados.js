@@ -3,6 +3,45 @@ window.OBRA = {
  "fim": "2027-08-31",
  "historico": [
   {
+   "data": "2026-12-30",
+   "etapa": "Terreno",
+   "titulo": "Terraplenagem do lote",
+   "texto": "A retroescavadeira movimentou a terra e escavou ao longo do muro de divisa, e caminhões trabalharam no lote à tarde. O barraco antigo saiu do terreno.",
+   "midias": [
+    {
+     "src": "midia/2026-12-30-foto-1.jpg",
+     "alt": "Lote com a terra nivelada na frente e montes de terra no fundo, ao lado do muro de divisa",
+     "legenda": "O lote no fim do dia"
+    }
+   ],
+   "emPe": [
+    {
+     "src": "midia/2026-12-30-video-1.mp4",
+     "capa": "midia/2026-12-30-video-1.jpg",
+     "alt": "Vídeo: a máquina junta a terra",
+     "legenda": "A máquina junta a terra"
+    },
+    {
+     "src": "midia/2026-12-30-video-2.mp4",
+     "capa": "midia/2026-12-30-video-2.jpg",
+     "alt": "Vídeo: terra empurrada ao longo do muro",
+     "legenda": "Terra empurrada ao longo do muro"
+    },
+    {
+     "src": "midia/2026-12-30-video-3.mp4",
+     "capa": "midia/2026-12-30-video-3.jpg",
+     "alt": "Vídeo: escavação ao lado do muro",
+     "legenda": "Escavação ao lado do muro"
+    },
+    {
+     "src": "midia/2026-12-30-video-4.mp4",
+     "capa": "midia/2026-12-30-video-4.jpg",
+     "alt": "Vídeo: caminhão no lote",
+     "legenda": "Caminhão no lote"
+    }
+   ]
+  },
+  {
    "data": "2026-12-29",
    "etapa": "Terreno",
    "titulo": "Terreno limpo",
